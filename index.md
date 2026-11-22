@@ -4,7 +4,7 @@ title: Neo Fitness 隐私政策 / Privacy Policy
 
 # Neo Fitness 隐私政策
 
-生效日期：2026 年 11 月 17 日
+生效日期：2026 年 11 月 22 日
 
 Neo Fitness（以下简称「本应用」）是一款个人开发、处于测试阶段的健身与健康记录应用。本应用的个人信息处理者为本应用开发者（即本应用 App Store 页面列明的卖家，以下简称「开发者」）。本政策说明本应用收集哪些数据、如何使用、发送给谁、保存多久，以及您如何撤回同意和删除数据。
 
@@ -12,11 +12,13 @@ Neo Fitness（以下简称「本应用」）是一款个人开发、处于测试
 
 本应用从「健康」App 读取的数据，以及您在本应用中记录的训练、饮食、围度、体重、血压、化验单与检查报告等，默认只保存在您的设备上（分享训练计划时除外，见第四节），用于生成健康与训练趋势。
 
+您使用「描述食物」或扫描包装时拍摄或选择的照片仅用于本次识别，本应用不另行保存这些照片；识别结果经您确认后，作为饮食记录或「我的食物」保存在您的设备上。
+
 经您授权，本应用会将您录入的体重、腰围、血压、营养摄入、体成分（体脂率、去脂体重）及训练记录（含训练期间的心率、能量消耗和训练耗力评分）写入「健康」App。
 
 ## 二、启用 Neo Intelligence 后发送的数据
 
-Neo Intelligence 包括新用户引导生成训练计划、对话问答、训练完成后的自动分析、饮食与围度的自动分析、扫描食品或补剂包装识别营养成分、训练周报与月报，以及每日将对话整理为记忆。只有在您同意后才会启用；未启用时，本应用不发送 AI 处理请求。您登录、管理或删除账号时，本应用仍需与 Apple 和 Neo Fitness 服务器通信；分享或导入训练计划时，本应用需与 Neo Fitness 服务器通信。
+Neo Intelligence 包括新用户引导生成训练计划、对话问答、训练完成后的自动分析、饮食与围度的自动分析、扫描食品或补剂包装识别营养成分、根据您对餐食的文字描述和照片识别食物与份量、训练周报与月报，以及每日将对话整理为记忆。只有在您同意后才会启用；未启用时，本应用不发送 AI 处理请求。您登录、管理或删除账号时，本应用仍需与 Apple 和 Neo Fitness 服务器通信；分享或导入训练计划时，本应用需与 Neo Fitness 服务器通信。
 
 启用后，为生成回答，本应用会将以下数据直接发送至大语言模型服务合作方处理。合作方的服务器位于中国内地，您的数据将传输至中国内地处理：
 
@@ -28,6 +30,7 @@ Neo Intelligence 包括新用户引导生成训练计划、对话问答、训练
 - 血压记录（如您记录过）；
 - 您选择让 AI 读取的化验单与检查报告文件；
 - 您扫描食品或补剂包装时拍摄或选择的营养成分表照片与包装正面照片；
+- 您使用「描述食物」时输入的文字描述（包括语音输入转写后的文字）、拍摄或选择的餐食照片（每次最多 4 张，可以只提交文字），以及为便于识别一并发送的「我的食物」中的食物名称和当前餐次餐单中的食物名称；
 - 您在对话中附加的照片、视频、PDF、文本和音频文件；
 - 您在新用户引导「身体有要注意的吗？」中对健康状况问题的回答，包括：是否被医生告知心脏有问题或只能进行医生建议的运动；运动时或平时是否有过胸痛、胸闷；过去一年内是否因头晕失去平衡或晕倒；是否患有高血压，或正在服用治疗心脏、血压、血糖的药物；是否正在怀孕或处于产后一年内；是否有运动时会加重的关节、骨骼或腰背伤病。仅发送您已作答的题目；未作答的题目不发送。上述回答在生成训练计划和对话回答时一并发送，用于避免安排不适合的运动强度；
 - 您在引导问题、「我的要求」和对话中填写的内容，以及由对话整理出的记忆。
@@ -42,12 +45,12 @@ Neo Intelligence 包括新用户引导生成训练计划、对话问答、训练
 |---|---|
 | Neo Fitness 服务器（位于中国内地北京） | 验证 Apple 登录、保存必要的账号资料和 AI 使用量、按个人额度控制 AI 使用量、发放临时 AI 访问凭证、保存您分享的训练计划及处理删除请求 |
 | Apple | 登录认证及撤销授权 |
-| 大语言模型服务合作方（位于中国内地） | 根据提交的数据生成回答；语音转写 |
+| 大语言模型服务合作方（位于中国内地） | 根据提交的数据生成回答；识别营养成分，以及根据文字描述和餐食照片识别食物与份量；语音转写 |
 | 美国国家医学图书馆（NLM）运营的 PubMed 服务（位于美国） | 文献检索：英文检索词、设备 IP 地址 |
 
 除 PubMed 外，上述接收方均位于中国内地，相关数据将传输至中国内地处理。
 
-大语言模型服务合作方仅在您启用 Neo Intelligence 后接收数据，且仅将其用于为您生成回答、识别营养成分和转写语音。合作方受合同约束，对您的数据提供与本政策一致的保护；其数据处理条款禁止将您的数据用于训练或改进模型。合作方可能依其条款和适用法律，在有限期限内保存调用时产生的数据；开发者无法删除合作方保存的数据。
+大语言模型服务合作方仅在您启用 Neo Intelligence 后接收数据，且仅将其用于为您生成回答、识别营养成分、根据文字描述和餐食照片识别食物与份量，以及转写语音。合作方受合同约束，对您的数据提供与本政策一致的保护；其数据处理条款禁止将您的数据用于训练或改进模型。合作方可能依其条款和适用法律，在有限期限内保存调用时产生的数据；开发者无法删除合作方保存的数据。
 
 当您向 Neo Intelligence 提出涉及文献的问题时，本应用会将英文检索词发送至美国国家医学图书馆（NLM）运营的 PubMed 服务，检索词和您的设备 IP 地址将传输至美国。
 
@@ -58,7 +61,7 @@ Neo Intelligence 包括新用户引导生成训练计划、对话问答、训练
 - Neo Fitness 服务器保存账号标识、显示名、开发者为识别账号添加的备注、个人额度、注册及最近使用时间、App 版本、每周 AI 使用量统计和用于防止同一请求被重复计入额度的请求编号，用于登录和额度管理。开发者可查看账号与用量清单。账号资料和相关管理记录保留至删除账号；每周 AI 使用量统计和请求编号保留 35 天后到期自动删除，删除账号时随删除完成一并删除；临时登录记录有效期为 5 分钟，过期后清理；Apple 授权令牌不长期保存。
 - 您分享训练计划时，Neo Fitness 服务器保存分享的训练计划，内容为计划名称及每日训练安排：动作、组数、次数、组间休息、热身组、目标强度、当前计划重量（可能取自最近一次训练）和有氧安排，不含历次训练记录或体重。计划名称、训练日名称、主练部位、有氧说明和动作名称可能由 Neo Intelligence 生成，或来自您导入的计划。上传前，本应用会自动识别其中常见的健康状况或伤病描述并进行替换，但无法识别全部说法；未被识别的内容将按原文保存在 Neo Fitness 服务器上，持有分享码的已登录用户均可查看。如上述名称或说明中含有您不希望他人看到的内容，请勿分享该计划。分享记录同时保存您的账号标识及分享的创建和到期时间，用于限制每日分享次数，以及删除账号时删除您的分享。
 - 任何持有分享码的已登录用户均可取回分享的训练计划，取回的内容不含您的账号信息；取回时服务器不记录取回者。请仅将分享码提供给您信任的人。分享码有效期为 30 天；到期后，分享的计划及分享记录由服务器自动删除。删除账号时，您创建的训练计划分享随删除完成一并删除。分享创建后无法在到期前撤回；如需提前删除，可删除账号。他人已导入的计划保存在其设备上，不在删除范围内。
-- 赞或踩反馈仅保存在您的设备上，不上传至 Neo Fitness 服务器。除您分享的训练计划外，对话、健康数据和文件均不保存在 Neo Fitness 服务器上；分享的训练计划按本节第二项的说明保存，其中可能包含未被识别的健康状况或伤病描述。
+- 赞或踩反馈仅保存在您的设备上，不上传至 Neo Fitness 服务器。除您分享的训练计划外，对话、健康数据、照片和文件均不保存在 Neo Fitness 服务器上；分享的训练计划按本节第二项的说明保存，其中可能包含未被识别的健康状况或伤病描述。
 - 服务器运行日志不包含问题、回答、健康数据、IP 地址或登录令牌。
 
 ## 五、您的权利、撤回同意与删除数据
@@ -84,7 +87,7 @@ Neo Intelligence 包括新用户引导生成训练计划、对话问答、训练
 
 # Neo Fitness Privacy Policy
 
-Effective date: November 17, 2026
+Effective date: November 22, 2026
 
 Neo Fitness ("the App") is an independently developed fitness and health tracking app currently in testing. Your personal information is processed by the developer of the App (the seller listed on the App's App Store page; "the Developer"). This policy explains what data the App collects, how it is used, who receives it, how long it is kept, and how you can withdraw consent and delete your data.
 
@@ -94,11 +97,13 @@ The App's interface is currently available in Chinese; interface labels below ar
 
 Data the App reads from Apple Health, and the workouts, meals, body measurements, weight, blood pressure, lab and medical reports and other records you enter in the App, are stored only on your device by default, except when you share a training plan (see Section 4), and are used to generate health and training trends.
 
+Photos that you take or select when using "描述食物" (Describe Food) or scanning packaging are used only for that recognition; the App does not keep a separate copy of them. After you confirm the recognition results, they are stored on your device as meal records or in "我的食物" (My Foods).
+
 With your permission, the App writes the weight, waist circumference, blood pressure, nutrition intake, body composition (body fat percentage and lean body mass) and workouts (including heart rate, energy burned and workout effort scores during workouts) you record to Apple Health.
 
 ## 2. Data sent when Neo Intelligence is enabled
 
-Neo Intelligence covers AI-generated training plans during onboarding, chat answers, automatic post-workout analysis, automatic analysis of meals and body measurements, recognition of nutrition information from scanned food or supplement packaging, weekly and monthly training reports, and the daily organization of chats into memories. It is enabled only after you give consent; while it is not enabled, the App sends no AI processing requests. When you sign in, manage or delete your account, the App still communicates with Apple and the Neo Fitness server; when you share or import a training plan, the App communicates with the Neo Fitness server.
+Neo Intelligence covers AI-generated training plans during onboarding, chat answers, automatic post-workout analysis, automatic analysis of meals and body measurements, recognition of nutrition information from scanned food or supplement packaging, recognition of foods and portion sizes from your text description and photos of a meal, weekly and monthly training reports, and the daily organization of chats into memories. It is enabled only after you give consent; while it is not enabled, the App sends no AI processing requests. When you sign in, manage or delete your account, the App still communicates with Apple and the Neo Fitness server; when you share or import a training plan, the App communicates with the Neo Fitness server.
 
 Once enabled, to generate answers the App sends the following data directly to its large language model partners for processing. The partners' servers are located in mainland China, and your data is transferred to mainland China for processing:
 
@@ -110,6 +115,7 @@ Once enabled, to generate answers the App sends the following data directly to i
 - Blood pressure records (if you have recorded any);
 - Lab and medical report files you choose to have the AI read;
 - Photos of nutrition labels and package fronts that you take or select when scanning food or supplement packaging;
+- The text description that you enter when using "描述食物" (Describe Food), including text transcribed from voice input, the meal photos that you take or select (up to 4 per submission; a submission may contain text only), and the names of foods in "我的食物" (My Foods) and in the meal plan for the current meal, which are sent to help recognize the foods;
 - Photos, videos, PDFs, text files and audio files you attach in chats;
 - Your answers to the health questions in the "身体有要注意的吗？" (Anything to Note About Your Body?) step of onboarding, covering: whether a doctor has told you that you have a heart condition or should only do exercise recommended by a doctor; whether you have had chest pain or chest tightness during exercise or at other times; whether you have lost your balance because of dizziness, or fainted, in the past year; whether you have high blood pressure or are taking medication for a heart condition, blood pressure or blood sugar; whether you are pregnant or within one year after giving birth; and whether you have a joint, bone or back injury or condition that exercise makes worse. Only the questions you have answered are sent; unanswered questions are not sent. These answers are sent together with requests to generate training plans and chat answers, and are used to avoid scheduling exercise at an unsuitable intensity;
 - What you enter in onboarding questions, "我的要求" (My Requirements) and chats, and memories organized from your chats.
@@ -124,12 +130,12 @@ The App does not request access to reproductive health data in Apple Health (suc
 |---|---|
 | Neo Fitness server (located in Beijing, mainland China) | Verifies Apple sign-in, stores necessary account information and AI usage, applies individual limits to AI usage, issues temporary AI access credentials, stores training plans you share and processes deletion requests |
 | Apple | Sign-in authentication and authorization revocation |
-| Large language model partners (located in mainland China) | Generate answers from the submitted data; transcribe voice input |
+| Large language model partners (located in mainland China) | Generate answers from the submitted data; recognize nutrition information, and recognize foods and portion sizes from text descriptions and meal photos; transcribe voice input |
 | PubMed service operated by the U.S. National Library of Medicine (NLM) (located in the United States) | Literature search: English search terms and device IP address |
 
 Except for PubMed, the recipients above are located in mainland China, and the related data is transferred to mainland China for processing.
 
-The large language model partners receive data only after you enable Neo Intelligence and use it only to generate answers, recognize nutrition information and transcribe voice input for you. The partners are contractually bound to protect it in a manner consistent with this policy; their data processing terms prohibit using your data to train or improve models. The partners may retain data generated by each request for a limited period under their terms and applicable law; the Developer cannot delete data retained by the partners.
+The large language model partners receive data only after you enable Neo Intelligence and use it only to generate answers, recognize nutrition information, recognize foods and portion sizes from text descriptions and meal photos, and transcribe voice input for you. The partners are contractually bound to protect it in a manner consistent with this policy; their data processing terms prohibit using your data to train or improve models. The partners may retain data generated by each request for a limited period under their terms and applicable law; the Developer cannot delete data retained by the partners.
 
 When you ask Neo Intelligence a question involving scientific literature, the App sends English search terms to the PubMed service operated by the U.S. National Library of Medicine (NLM); the search terms and your device's IP address are transferred to the United States.
 
@@ -140,7 +146,7 @@ The Developer does not sell your data, does not use it for advertising, and does
 - The Neo Fitness server stores account identifiers, display names, notes added by the Developer to identify accounts, individual limits, registration and last-use times, App versions, weekly AI usage statistics and request identifiers used to prevent the same request from being counted twice against the limit, for sign-in and quota management. The Developer can view account and usage lists. Account information and related management records are retained until account deletion. Weekly AI usage statistics and request identifiers are retained for 35 days and then deleted automatically, or upon completion of account deletion; temporary sign-in records are valid for 5 minutes and are removed after they expire. Apple authorization tokens are not stored long term.
 - When you share a training plan, the Neo Fitness server stores the shared training plan: its name and daily schedule, including exercises, sets, repetitions, rest between sets, warm-up sets, target intensity, current planned training weights (which may come from your latest workout) and cardio. It does not include past workout records or body weight. Plan names, training day names, focus descriptions, cardio descriptions and exercise names may be generated by Neo Intelligence or come from a plan you imported. Before upload, the App automatically detects and replaces common descriptions of health conditions or injuries in these names and descriptions, but it cannot detect every phrasing. Text that is not detected is stored unchanged on the Neo Fitness server and can be viewed by any signed-in user who has the share code. If these names or descriptions contain anything you do not want others to see, do not share the plan. The share record also stores your account identifier and the share's creation and expiry times. These are used to limit daily shares and to delete your shares when your account is deleted.
 - Any signed-in user who has the share code can retrieve the shared training plan; the retrieved content does not include your account information. The server does not record who retrieves a shared plan. Give share codes only to people you trust. A share code is valid for 30 days; after it expires, the shared plan and share record are deleted automatically by the server. When you delete your account, training plan shares you created are deleted upon completion of account deletion. A share cannot be withdrawn before it expires; to delete it earlier, delete your account. Plans already imported by others are stored on their devices and are not included in the deletion.
-- Positive and negative ratings are stored only on your device and are not uploaded to the Neo Fitness server. Chats, health data and files are not stored on the Neo Fitness server, except that a training plan you share is stored as described above and may contain undetected descriptions of health conditions or injuries.
+- Positive and negative ratings are stored only on your device and are not uploaded to the Neo Fitness server. Chats, health data, photos and files are not stored on the Neo Fitness server, except that a training plan you share is stored as described above and may contain undetected descriptions of health conditions or injuries.
 - Server logs do not contain questions, answers, health data, IP addresses or sign-in tokens.
 
 ## 5. Your rights, withdrawing consent and deleting data
